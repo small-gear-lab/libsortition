@@ -13,7 +13,7 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "node-gyp": "^13.1.0"
+    "node-gyp": "^13.2.0"
   },
   "license": "MIT OR Apache-2.0",
   "private": true,
